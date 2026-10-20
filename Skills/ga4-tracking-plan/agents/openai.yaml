@@ -1,0 +1,4 @@
+interface:
+  display_name: "GA4 Tracking Plan"
+  short_description: "Design a GA4 tracking plan from a URL, Figma file or codebase"
+  default_prompt: "Create a GA4 tracking plan for this page or flow:"
