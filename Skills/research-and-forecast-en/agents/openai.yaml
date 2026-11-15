@@ -1,0 +1,14 @@
+interface:
+  display_name: In-depth Research and Forecasting (English)
+  short_description: Source-critical research and well-grounded forecasts
+  default_prompt: Use $research-and-forecast-en to research the topic thoroughly,
+    weigh the strongest sources, and provide reasoned conclusions with explicit uncertainty.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

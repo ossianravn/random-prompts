@@ -1,0 +1,14 @@
+interface:
+  display_name: Grundig research og prognoser
+  short_description: Kildekritisk research, analyse og begrundede prognoser
+  default_prompt: Brug $research-and-forecast til at undersøge emnet grundigt, afveje
+    de vigtigste kilder og give begrundede konklusioner med tydelig usikkerhed.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
