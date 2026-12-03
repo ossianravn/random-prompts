@@ -1,0 +1,102 @@
+[
+  {
+    "query": "Research tonight's Newcastle–Manchester United match in depth: score, team events, and every starter's shots, SOT, fouls and tackles.",
+    "should_trigger": true,
+    "split": "development"
+  },
+  {
+    "query": "Use $football-forecast for this fixture and compare your estimates with current prices.",
+    "should_trigger": true,
+    "split": "development"
+  },
+  {
+    "query": "Here are the confirmed starting elevens. Update the whole prediction so it stands on its own.",
+    "should_trigger": true,
+    "split": "development"
+  },
+  {
+    "query": "Great, now do exactly the same for Coventry–Ipswich.",
+    "should_trigger": true,
+    "split": "development"
+  },
+  {
+    "query": "Which players look strongest for two shots or one shot on target in tomorrow's game?",
+    "should_trigger": true,
+    "split": "development"
+  },
+  {
+    "query": "Predict fouls for and against both teams and players; I also want free kicks and tackles.",
+    "should_trigger": true,
+    "split": "development"
+  },
+  {
+    "query": "Give me a complete forecast for every Women's Nations League fixture in this window.",
+    "should_trigger": true,
+    "split": "development"
+  },
+  {
+    "query": "Analyse this simulated football match using the supplied lineups and historical player data as proxies.",
+    "should_trigger": true,
+    "split": "development"
+  },
+  {
+    "query": "Review our timestamped match forecasts against the actual outcomes and the prices we recorded.",
+    "should_trigger": true,
+    "split": "holdout"
+  },
+  {
+    "query": "Kickoff has passed: at 35 minutes it is 0–0 with one red card. Update the remaining match and player-event outlook.",
+    "should_trigger": true,
+    "split": "holdout"
+  },
+  {
+    "query": "What was the final score of Newcastle–Manchester United yesterday?",
+    "should_trigger": false,
+    "split": "development"
+  },
+  {
+    "query": "List the kickoff times for tonight's Premier League matches.",
+    "should_trigger": false,
+    "split": "development"
+  },
+  {
+    "query": "Summarize this football injury announcement in two sentences.",
+    "should_trigger": false,
+    "split": "development"
+  },
+  {
+    "query": "Explain what a Poisson distribution is using goals as an example.",
+    "should_trigger": false,
+    "split": "development"
+  },
+  {
+    "query": "Write Python code that evaluates a Poisson PMF; no match analysis is needed.",
+    "should_trigger": false,
+    "split": "development"
+  },
+  {
+    "query": "Optimize my Fantasy Premier League squad transfers within a £100m budget.",
+    "should_trigger": false,
+    "split": "development"
+  },
+  {
+    "query": "Rewrite this betting preview in clearer English without changing its claims.",
+    "should_trigger": false,
+    "split": "development"
+  },
+  {
+    "query": "Forecast next year's inflation and compare economists' estimates.",
+    "should_trigger": false,
+    "split": "development"
+  },
+  {
+    "query": "What do tackles won and tackles attempted mean?",
+    "should_trigger": false,
+    "split": "holdout"
+  },
+  {
+    "query": "Create a reusable skill for football forecasts from this document.",
+    "should_trigger": false,
+    "split": "holdout"
+  }
+]
