@@ -56,9 +56,11 @@ Collect, with source and retrieval time:
 - Actual starting XIs, formations, substitutions and each forecast player's
   minutes. Red cards, injuries and other interruptions with their minute.
 - Every team and player count the forecast covered, from **the forecast's own
-  provider and definition**. When that provider is unavailable, use another,
-  name it beside the affected items, and treat a definition mismatch as
-  ungradable rather than close enough.
+  provider and definition**. Read the provider's stated totals instead of
+  tallying its event list; the research protocol's source-selection section
+  holds the provider-specific notes. When that provider is unavailable, use
+  another, name it beside the affected items, and treat a definition mismatch
+  as ungradable rather than close enough.
 - Chance quality for both teams (xG with its provider, shots) as a check on
   whether the score reflected the play.
 - Settlement of each priced selection under the terms the forecast recorded.

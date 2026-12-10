@@ -73,6 +73,14 @@ cross-check or separate sensitivity model; it is not an interchangeable extra
 row. Check whether a page's “shooting accuracy” denominator includes blocked
 shots before using it as SOT divided by all shots.
 
+Take a count from the provider's own stated total, not from a tally of its
+event list. On FotMob, read shots on target from the explicit `ShotsOnTarget`
+statistic in the match page's embedded data (`content.stats.Periods.All` for
+teams, `content.playerStats` for players). The shot map's `isOnTarget` flag also
+marks blocked attempts, so counting flagged events overstates shots on target.
+Where a shot-map count is used, reconcile it with the explicit totals and
+inspect the blocked events when they differ.
+
 ## Match and player data collection
 
 Start with current-season team aggregates and a relevant longer baseline. Inspect
