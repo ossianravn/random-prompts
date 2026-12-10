@@ -60,6 +60,11 @@
     "split": "holdout"
   },
   {
+    "query": "Go through the learnings files from my last ten match reviews and update the football forecast skill with what holds up.",
+    "should_trigger": true,
+    "split": "development"
+  },
+  {
     "query": "Write a short match report on last night's Brentford–Everton game.",
     "should_trigger": false,
     "split": "development"

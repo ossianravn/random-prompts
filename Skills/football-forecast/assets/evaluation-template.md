@@ -68,6 +68,13 @@ forecast's 90% range; 🟡 and ❌ cells were outside it; ⚪ cells were not gra
 
 [same table]
 
+### Player thresholds
+
+| Forecast item | Forecast probability | What happened | Mark |
+| --- | --- | --- | --- |
+| [Player] 2+ shots | 75% | Did not start | ⚪ Not graded: did not start |
+| [Player] 3+ shots | 68% | 5 shots | ✅ Hit |
+
 Outside the 90% range: [n] of [N] graded cells (about one in ten or fewer is
 expected by chance). Direction by metric: [above/below the forecast mean].
 Keepers and substitutes: [saves and bench events against the forecast].
@@ -93,9 +100,9 @@ changed.]
 
 ## Learnings
 
-[Either "No learnings from this match." with one sentence of reasoning, or each
-entry added, changed or removed in `learnings.md`, and each watch item opened or
-re-tallied, with the file's path.]
+[Either "No proposed learnings from this match." with one sentence of reasoning,
+or each proposed learning and each observation in one line. Then the name of the
+match's learnings file. Nothing in the skill was changed.]
 
 ## Sources
 

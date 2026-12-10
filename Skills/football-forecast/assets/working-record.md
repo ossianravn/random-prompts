@@ -13,7 +13,6 @@ These are working notes, not a requirement to publish every field.
 - XI sources and status / visible bench:
 - Mode and explicit user narrowing, if any / fixtures covered:
 - Full-mode coverage contract plus added metrics:
-- Matching entries from `learnings.md` and the check each requires:
 - Decisive unresolved questions:
 
 | Unit/field | Owner | Status | Evidence or attempted sources | Forecast/output location | Next action |

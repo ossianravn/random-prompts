@@ -1,34 +1,52 @@
-# Football forecast learnings
+# Learnings template
 
-Read this file before collecting evidence for a forecast. Post-match reviews
-maintain it under the rules in `references/post-match-review.md`.
+Copy the structure below the line into the match's learnings file. Replace the
+bracketed text and write in English. The file must make sense on its own: it is
+read later, together with other matches' files, without the evaluation or the
+conversation. Write "None." under a heading with no entries; keep the heading.
+Enter each finding once. Table cells hold a number; the last column adds the
+event in a few words.
+Admission tests and the consolidation step are defined in
+`references/post-match-review.md`.
 
-- **Learnings** are checks to carry out when their scope matches the fixture.
-  Each one directs attention to evidence. None replaces current evidence or
-  supplies a number.
-- **Watch list** entries are unconfirmed patterns. Do not apply them to a
-  forecast. Reviews update their tallies.
+---
 
-## Learnings
+# Learnings: [Home] v [Away], [YYYY-MM-DD]
 
-<!-- Entry format:
+- **Result:** [home goals]–[away goals] · **Competition:** [competition]
+- **Forecast reviewed:** [cutoff time and timezone, lineup status]
+- **Event data:** [provider(s) and whether the same as the forecast used]
+- **Scorecard:** ✅ [n] · 🟡 [n] · ❌ [n] · ⚪ [n]
+- **Match events:** [red card, early injury, late withdrawal, or "none"]
+- **Evaluation file:** [file name]
+
+## Proposed learnings
+
+Findings that passed all five admission tests.
+
 ### [Short rule in the imperative]
 - Scope: [provider / competition / metric / situation]
 - Do: [the check or step, and where in the workflow it belongs]
-- Evidence: [what was knowable and went wrong, or the source fact; fixture and date]
-- Added: [YYYY-MM-DD] · Last confirmed: [YYYY-MM-DD]
--->
+- Evidence: [what was knowable before the cutoff and went wrong, or the source fact]
+- Status: proposed
 
-None yet.
+## Observations
 
-## Watch list
+Possible patterns and lapses seen in this match alone. They count only if other
+matches repeat them.
 
-<!-- Entry format:
-### [Hypothesis]
+### [Hypothesis or lapse]
 - Scope: [provider / competition / metric / situation]
-- Tally: supported [n] · contradicted [n] · fixtures: [YYYY-MM-DD Home v Away (+ or −), ...]
-- Would become: [the check it turns into if confirmed]
-- Opened: [YYYY-MM-DD]
--->
+- Seen here: [the graded items that show it, with numbers]
+- Would become: [the check it turns into if other matches confirm it]
+- Status: open
 
-None yet.
+## Direction of errors
+
+Graded counts only. Counts moved by a match event are listed in the last column
+so they can be set aside.
+
+| Metric | Graded | Above forecast | Below forecast | Outside 90% range | Moved by a match event |
+| --- | --- | --- | --- | --- | --- |
+| Team shots | [n] | [n] | [n] | [n] | [n and which event] |
+| Player shots | [n] | [n] | [n] | [n] | |

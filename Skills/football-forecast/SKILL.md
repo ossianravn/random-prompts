@@ -9,8 +9,9 @@ description: >-
   predictions or betting odds. Apply to confirmed-XI updates, supplied lineup
   images, multiple fixtures, and contextual requests such as "do the same for
   this match". Also use after the match on an earlier football forecast: check
-  the outcome, show what the forecast hit and missed, save the evaluation, and
-  record reusable learnings. Simple result lookups, news summaries, general
+  the outcome, show what the forecast hit and missed, and save the evaluation
+  with a learnings file for that match. Use on request to fold saved learnings
+  files into this skill. Simple result lookups, news summaries, general
   probability lessons, fantasy squad management, and forecasts outside
   association football use their own workflows.
 ---
@@ -45,6 +46,10 @@ how a forecast did. Confirm the match status first: the same invocation before
 full time is a request to update that forecast. Review mode follows section 9
 and the post-match review guide; sections 1–8 build a forecast.
 
+A review saves its findings beside the evaluation and changes nothing in this
+skill. The skill changes only when the user asks to go through saved learnings
+files and update it; that request follows section 10.
+
 ### Full-mode coverage contract
 
 | Research and output unit | Required coverage |
@@ -75,14 +80,7 @@ For full mode, read the research protocol, agent briefs, team model, player even
 and output guide **before collecting evidence**. Start the working record with
 the coverage contract. Read the calculation guide when calculations begin. Focused
 mode uses the applicable subset. Review mode reads the post-match review guide
-and the evaluation template. These load decisions follow the scope above.
-
-Before collecting evidence for any forecast, read `learnings.md` in this skill's
-root folder when it exists, and `football-forecast-evaluations/learnings.md` in
-the working directory when that exists. Enter each entry under Learnings whose
-scope matches the fixture in the working record as a check to carry out. A
-learning directs attention to evidence; it never replaces current evidence or
-supplies a number. Leave Watch list entries out of the forecast.
+and its two templates. These load decisions follow the scope above.
 
 | Resource | Read or run when |
 | --- | --- |
@@ -91,12 +89,11 @@ supplies a number. Leave Watch list entries out of the forecast.
 | [Team model](references/team-model.md) | Before numerical result, score, or team-event forecasts |
 | [Player events](references/player-events.md) | Before player forecasts, referee effects, or foul/free-kick/tackle interpretation |
 | [Output and updates](references/output-and-updates.md) | Before writing a full report or applying lineup changes |
-| [Post-match review](references/post-match-review.md) | Before reviewing a finished match against an earlier forecast, writing to `learnings.md`, or evaluating a set of forecasts |
+| [Post-match review](references/post-match-review.md) | Before reviewing a finished match against an earlier forecast, folding saved learnings files into this skill, or evaluating a set of forecasts |
 | [Calculation tools](references/calculation-tools.md) | Before running `scripts/forecast_math.py`; contains exact input contracts and examples |
 | [Working record](assets/working-record.md) | Maintain for full mode; use relevant fields for focused mode |
 | [Evaluation template](assets/evaluation-template.md) | When writing the saved post-match evaluation |
-| [Learnings template](assets/learnings-template.md) | When a review records the first learning or watch item and `learnings.md` does not exist |
-| `learnings.md`, created by reviews | Before collecting evidence for any forecast, when it exists |
+| [Learnings template](assets/learnings-template.md) | When writing the learnings file for a reviewed match |
 | [Behavioral cases](evals/evals.json) and [trigger cases](evals/trigger-evals.json) | When evaluating or changing this skill, rather than researching a live fixture |
 | [Research evaluation](evals/research-evaluation.md) | When validating autonomous research from a short prompt; keep its rubric outside the tested agent's task |
 | `evals/test_forecast_math.py` | Run after changing numerical code |
@@ -360,12 +357,23 @@ flaw; evaluate repeated forecasts against a relevant baseline and the informatio
 available at each cutoff.
 
 Write the evaluation from the template, lead with the scorecard, save it as a
-markdown file, and give the main findings in the response too. Record a learning
-or watch item only when it passes the guide's admission tests. Most single-match
-reviews add none, and saying so is a complete result. Report every change made
-to `learnings.md`.
+markdown file, and give the main findings in the response too. Save a learnings
+file for the match beside it. A finding is a proposed learning only when it
+passes the guide's admission tests. Most single-match reviews propose none, and
+saying so is a complete result.
 
 **Complete when:** every forecast item is graded or marked not graded with its
-reason; each headline miss has a cause with evidence; the evaluation file is
-saved and its path given; and `learnings.md` is updated or explicitly left
-unchanged.
+reason; each headline miss has a cause with evidence; and the evaluation and the
+match's learnings file are saved and their paths given.
+
+## 10. Fold saved learnings into the skill
+
+Do this only when the user asks for it, and follow the consolidation section of
+the post-match review guide. Read every learnings file the user points to, group
+the entries that describe the same finding, and count distinct fixtures. Adopt
+what meets the guide's thresholds by editing the instruction it belongs to in
+this skill, show the user each change, and mark every entry's outcome in its
+learnings file.
+
+**Complete when:** every entry in every file read is adopted, kept open or
+rejected with its reason, and the user has the list of changes made to the skill.
