@@ -1,11 +1,13 @@
-# Reports, updates, and evaluation
+# Reports and updates
 
 ## Contents
 
 - Full report contract
 - Presentation and interpretation
 - Confirmed-lineup update procedure
-- Evaluation of actual forecasts
+
+Reviewing a forecast after its match, and evaluating forecasts across matches,
+are covered in the [post-match review guide](post-match-review.md).
 
 ## Full report contract
 
@@ -155,31 +157,3 @@ Check all totals and related market recommendations again. Refresh material
 prices and match status. Deliver a complete revised report with a short opening
 account of the material changes; avoid a patch list that depends on the earlier
 answer. Label earlier source forecasts whose assumed lineups are now outdated.
-
-## Evaluation of actual forecasts
-
-Separate three questions:
-
-1. Was the research and calculation process faithful to the available evidence?
-2. Were the probabilities and count distributions accurate across repeated forecasts?
-3. Were selections profitable at the prices and settlement rules actually available?
-
-Freeze each forecast with timestamp, fixture, sources/cutoff, inputs, model version,
-lineup assumptions, probabilities, count means/distributions, prices, and terms.
-Keep pre-XI and confirmed-XI forecasts as distinct timestamped versions. Evaluate
-each against a baseline with the same information cutoff. Record the full set of
-forecasts and selections instead of retaining only successful examples.
-
-Use Brier score or log loss for categorical/threshold probabilities and state
-the convention. For example, three-class probabilities (0.5, 0.3, 0.2) with a draw
-give a summed Brier score of 0.78, or 0.26 under the mean-per-class convention.
-Use count errors and predictive-interval coverage for event forecasts; identify
-whether the point estimate is a mean or median. Assess calibration across enough
-comparable observations to make the uncertainty visible.
-
-Group related observations by fixture when assessing uncertainty: multiple props
-and thresholds from one game share conditions. Review failures in minutes,
-role, sample selection, definitions, and settlement separately from ordinary
-outcome variability. Update reusable assumptions only when repeated evidence or
-a clear process error supports the change. A successful score or a losing prop
-alone does not establish model quality.

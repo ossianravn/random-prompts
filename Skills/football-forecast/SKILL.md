@@ -8,9 +8,11 @@ description: >-
   tackles, corners, cards, goalkeeper events, and comparisons with published
   predictions or betting odds. Apply to confirmed-XI updates, supplied lineup
   images, multiple fixtures, and contextual requests such as "do the same for
-  this match". Also use to evaluate an earlier football forecast. Simple result
-  lookups, news summaries, general probability lessons, fantasy squad management,
-  and forecasts outside association football use their own workflows.
+  this match". Also use after the match on an earlier football forecast: check
+  the outcome, show what the forecast hit and missed, save the evaluation, and
+  record reusable learnings. Simple result lookups, news summaries, general
+  probability lessons, fantasy squad management, and forecasts outside
+  association football use their own workflows.
 ---
 
 # Football Forecast
@@ -36,6 +38,12 @@ Use focused mode when the user explicitly selects a smaller task, such as
 and load only its relevant resources. A short prompt by itself selects full mode.
 An explicit request for a brief summary can shorten presentation; retain the
 research needed to support the requested conclusions.
+
+Use review mode when the skill is invoked on an earlier forecast (a previous
+response, pasted text, or a file) whose match has finished, or when the user asks
+how a forecast did. Confirm the match status first: the same invocation before
+full time is a request to update that forecast. Review mode follows section 9
+and the post-match review guide; sections 1–8 build a forecast.
 
 ### Full-mode coverage contract
 
@@ -66,7 +74,15 @@ Never describe a calculation or test as executed when it was only proposed.
 For full mode, read the research protocol, agent briefs, team model, player events,
 and output guide **before collecting evidence**. Start the working record with
 the coverage contract. Read the calculation guide when calculations begin. Focused
-mode uses the applicable subset. These load decisions follow the scope above.
+mode uses the applicable subset. Review mode reads the post-match review guide
+and the evaluation template. These load decisions follow the scope above.
+
+Before collecting evidence for any forecast, read `learnings.md` in this skill's
+root folder when it exists, and `football-forecast-evaluations/learnings.md` in
+the working directory when that exists. Enter each entry under Learnings whose
+scope matches the fixture in the working record as a check to carry out. A
+learning directs attention to evidence; it never replaces current evidence or
+supplies a number. Leave Watch list entries out of the forecast.
 
 | Resource | Read or run when |
 | --- | --- |
@@ -74,9 +90,13 @@ mode uses the applicable subset. These load decisions follow the scope above.
 | [Agent briefs](references/agent-briefs.md) | Before delegating research or independent review |
 | [Team model](references/team-model.md) | Before numerical result, score, or team-event forecasts |
 | [Player events](references/player-events.md) | Before player forecasts, referee effects, or foul/free-kick/tackle interpretation |
-| [Output and updates](references/output-and-updates.md) | Before writing a full report, applying lineup changes, or evaluating results |
+| [Output and updates](references/output-and-updates.md) | Before writing a full report or applying lineup changes |
+| [Post-match review](references/post-match-review.md) | Before reviewing a finished match against an earlier forecast, writing to `learnings.md`, or evaluating a set of forecasts |
 | [Calculation tools](references/calculation-tools.md) | Before running `scripts/forecast_math.py`; contains exact input contracts and examples |
 | [Working record](assets/working-record.md) | Maintain for full mode; use relevant fields for focused mode |
+| [Evaluation template](assets/evaluation-template.md) | When writing the saved post-match evaluation |
+| [Learnings template](assets/learnings-template.md) | When a review records the first learning or watch item and `learnings.md` does not exist |
+| `learnings.md`, created by reviews | Before collecting evidence for any forecast, when it exists |
 | [Behavioral cases](evals/evals.json) and [trigger cases](evals/trigger-evals.json) | When evaluating or changing this skill, rather than researching a live fixture |
 | [Research evaluation](evals/research-evaluation.md) | When validating autonomous research from a short prompt; keep its rubric outside the tested agent's task |
 | `evals/test_forecast_math.py` | Run after changing numerical code |
@@ -301,8 +321,6 @@ forecast and use rounded probabilities consistent with input quality.
 
 A confirmed-XI update is a complete revised report with a short account of the
 material changes. Preserve the original timestamped forecast for evaluation.
-Do not treat one close score prediction as proof of calibration. Evaluate repeated
-forecasts against a relevant baseline and the information available at each cutoff.
 
 ### Completion gate
 
@@ -320,3 +338,34 @@ explicitly narrowed it. Use compact tables and substantive explanation; report
 length follows the evidence and coverage, rather than a short-answer habit or a
 word quota. The final answer stands on its own and preserves useful conclusions
 alongside the specific remaining uncertainties.
+
+## 9. Review a finished match
+
+Follow the post-match review guide. Work from the actual earlier forecast, quoted
+as written, in the last version issued before kickoff. Retrieve the result, the
+actual lineups and minutes, and every team and player count the forecast covered,
+from the forecast's own provider and definitions.
+
+Grade each forecast item with the guide's fixed marks and rules, and show beside
+each mark how probable the forecast made what happened. Leave ungraded, with the
+reason, any item whose condition did not occur, such as a projected starter who
+did not start.
+
+Keep the grade and the diagnosis separate. A forecast is a probability statement:
+a sound one misses often and a flawed one sometimes hits. Explain the misses and
+audit the leading hits using only what was knowable at the cutoff. Whatever that
+evidence does not show to be a process error is ordinary variance or a match
+event. One close score is no proof of calibration, and one miss is no proof of a
+flaw; evaluate repeated forecasts against a relevant baseline and the information
+available at each cutoff.
+
+Write the evaluation from the template, lead with the scorecard, save it as a
+markdown file, and give the main findings in the response too. Record a learning
+or watch item only when it passes the guide's admission tests. Most single-match
+reviews add none, and saying so is a complete result. Report every change made
+to `learnings.md`.
+
+**Complete when:** every forecast item is graded or marked not graded with its
+reason; each headline miss has a cause with evidence; the evaluation file is
+saved and its path given; and `learnings.md` is updated or explicitly left
+unchanged.

@@ -50,6 +50,21 @@
     "split": "holdout"
   },
   {
+    "query": "The match is over. Go through your forecast above and show me what you got right and wrong.",
+    "should_trigger": true,
+    "split": "development"
+  },
+  {
+    "query": "Here is the prediction you wrote for Saturday's Brentford–Everton game. Check how it turned out, save a review, and note anything worth remembering for next time.",
+    "should_trigger": true,
+    "split": "holdout"
+  },
+  {
+    "query": "Write a short match report on last night's Brentford–Everton game.",
+    "should_trigger": false,
+    "split": "development"
+  },
+  {
     "query": "What was the final score of Newcastle–Manchester United yesterday?",
     "should_trigger": false,
     "split": "development"
