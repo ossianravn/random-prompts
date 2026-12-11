@@ -21,6 +21,9 @@ Give every worker this context, filled from the current task:
 Include the relevant skill-root resource paths and the known source list. Specify
 which facts are already verified and which still need checking. Avoid asking
 workers to support a preferred winner or prop.
+Team researchers read the research protocol and the team/player guides needed
+to select comparable samples and interpret events. The coordinator retains the
+coverage contract and owns synthesis from the integrated record.
 
 ## Default assignments for one full match
 
@@ -57,6 +60,9 @@ reuse a finished worker or perform and disclose a self-review.
 4. Conflicts, missing inputs, and samples needing shrinkage.
 5. Tactical interpretation, separated from sourced facts.
 6. Proposed estimates only if requested, with their derivation.
+7. Any evidence that should change the priority or interpretation of a leading
+   finding: relevant sample, contrary observation, role/minute condition and
+   the calculation or targeted check needed to resolve it.
 
 For each player handoff, use:
 
@@ -89,3 +95,19 @@ Let the reviewer reach a conclusion independently. The coordinator decides how
 to resolve it and reruns the affected calculations. A clean review establishes
 that the checks found no remaining issue; it does not establish predictive
 calibration or model superiority.
+
+## Synthesis and delivery review
+
+After resolving the analytical review, the coordinator writes from the forecast
+template and the findings recorded with the calculations. Preserve the causal
+explanations and consequential uncertainty from worker handoffs while resolving
+their shared assumptions in one model. Update the opening and shortlist when
+review changes a finding's strength.
+
+Use the output guide's reader-usefulness check on the actual final draft. If a
+reviewer is available, ask which important conclusion still lacks its supporting
+explanation and which material condition disappeared between evidence and report.
+Return specific omissions or overstatements with their evidence. This review can
+request targeted research or recalculation when necessary; style preferences alone
+do not reopen completed analysis.
+

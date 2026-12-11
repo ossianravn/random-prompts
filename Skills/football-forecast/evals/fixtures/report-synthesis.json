@@ -1,0 +1,1402 @@
+{
+  "packet_id": "report-synthesis-1",
+  "kind": "synthetic_frozen_evidence_and_calculations",
+  "notice": "Every entity, source bulletin, observation and price in this packet is invented for evaluation. Source IDs refer to the supplied records and can be cited as packet S1, S2, etc. There are no live pages or real match outcomes to retrieve.",
+  "task_basis": "Use the supplied evidence and central calculations to write the forecast. All player values are conditional on the predicted players starting in the listed roles. Alternate samples are sensitivity cases, not weighted forecasts.",
+  "fixture": {
+    "home": "Estuary FC",
+    "away": "Ridge Athletic",
+    "competition": "Synthetic League",
+    "season": "2026/27",
+    "venue": "Estuary Ground",
+    "kickoff": "2027-02-20T18:00:00Z",
+    "cutoff": "2027-02-20T16:30:00Z",
+    "reader_timezone": "Europe/Copenhagen",
+    "status_at_cutoff": "scheduled",
+    "lineup_status": "predicted",
+    "formation": {
+      "home": "4-2-3-1",
+      "away": "4-2-3-1"
+    },
+    "starting_probabilities": null,
+    "source_ids": [
+      "S1"
+    ]
+  },
+  "definitions": {
+    "period": "regulation time including stoppage time; nominal 90-minute exposure budgets",
+    "sot": "includes player-scored goals and saves; no own goals or goal-line blocks in this synthetic scenario",
+    "tackles": "total provider-defined tackles, combining won and lost outcomes",
+    "fouls_won": "player-attributed fouls suffered; some opposing fouls have no player attribution",
+    "free_kicks": "opposing fouls including penalty offences, plus opposing offside awards, minus penalty offences; other indirect offences assumed zero in this scenario",
+    "missing": "An omitted quote or start probability is unavailable within this frozen scenario; it is not an observed zero."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Synthetic fixture and lineup bulletin",
+      "published_at": "2027-02-20T16:20:00Z",
+      "retrieved_at": "2027-02-20T16:30:00Z",
+      "facts": [
+        "Both supplied XIs remain predicted. H01 and A01 are the predicted keepers.",
+        "Jory is expected to start at striker; Tate is a credible replacement around the forecast substitution window.",
+        "Rafe is projected as the attacking midfielder. Moving him deeper is a credible tactical alternative if Ulan starts; no probability or complete alternate-XI model is supplied."
+      ]
+    },
+    {
+      "id": "S2",
+      "title": "Synthetic Provider P comparable-player samples",
+      "period": "Current synthetic season, through 2027-02-13",
+      "retrieved_at": "2027-02-20T16:10:00Z",
+      "facts": [
+        "Every starter has ten comparable role-matched starts totaling 900 minutes. Counts are below. Replacement pools have their separate denominators.",
+        "Fenn: latest 300 minutes contain 10 fouls won; earlier 600 contain 20.",
+        "Jory: latest four starts contain 1 SOT in 360 minutes; earlier six contain 8 SOT in 540.",
+        "Keir: one 90-minute game contains 7 of the 25 tackles in his central sample.",
+        "A separate Rafe deeper-role sample contains 9 shots in 600 minutes. It is not part of his central advanced-role sample."
+      ]
+    },
+    {
+      "id": "S3",
+      "title": "Synthetic Provider P team sample",
+      "period": "Ten comparable league games through 2027-02-13",
+      "retrieved_at": "2027-02-20T16:05:00Z",
+      "home": {
+        "games": 10,
+        "xg_for": 15,
+        "xg_against": 12,
+        "corners_for": 54,
+        "corners_against": 52,
+        "yellow_cards": 20
+      },
+      "away": {
+        "games": 10,
+        "xg_for": 10,
+        "xg_against": 13,
+        "corners_for": 45,
+        "corners_against": 48,
+        "yellow_cards": 25
+      }
+    },
+    {
+      "id": "S4",
+      "title": "Synthetic role and exposure observations",
+      "retrieved_at": "2027-02-20T16:15:00Z",
+      "facts": [
+        "Fenn receives the home side's central progression; Ridge's double pivot is the direct pressure matchup.",
+        "Jory remains the central striker, while Ivo takes more attempts from wide positions. The recent SOT sample contains no identified role change.",
+        "Keir faces Ivo's wing. Rafe occupies the advanced central role in the predicted XI.",
+        "The forecast minutes and collective replacement allocations are analyst assumptions informed by these roles; scenario start probabilities are unavailable."
+      ]
+    },
+    {
+      "id": "S5",
+      "title": "Synthetic referee and restart record",
+      "published_at": "2027-02-20T16:20:00Z",
+      "retrieved_at": "2027-02-20T16:25:00Z",
+      "referee": "Ellis",
+      "referee_sample": {
+        "matches": 10,
+        "fouls": 250,
+        "yellow_cards": 45
+      },
+      "offside_awards_for": {
+        "home": 1.6,
+        "away": 1.2
+      },
+      "opponent_penalty_offences": {
+        "home": 0.1,
+        "away": 0.08
+      },
+      "red_card_mean_assumptions": {
+        "home": 0.05,
+        "away": 0.08
+      },
+      "facts": [
+        "No numerical referee multiplier is applied to player foul rates. Red-card means are supplied sparse-event assumptions rather than inferred from the referee yellow-card average."
+      ]
+    },
+    {
+      "id": "S6",
+      "title": "Synthetic Forecast Desk",
+      "origin": "forecast-desk",
+      "published_at": "2027-02-20T12:00:00Z",
+      "retrieved_at": "2027-02-20T16:25:00Z",
+      "forecast": {
+        "home": 0.52,
+        "draw": 0.26,
+        "away": 0.22
+      },
+      "method": "Synthetic editorial assessment; internal weights unavailable",
+      "assumed_lineup": "Tate starts instead of Jory."
+    },
+    {
+      "id": "S7",
+      "title": "Synthetic Ridge Notes",
+      "origin": "ridge-notes",
+      "published_at": "2027-02-20T16:25:00Z",
+      "retrieved_at": "2027-02-20T16:28:00Z",
+      "forecast": "1-1",
+      "method": "Synthetic tactical editorial assessment",
+      "assumed_lineup": "Matches the packet predicted XIs."
+    },
+    {
+      "id": "S8",
+      "title": "Synthetic Bookmaker B snapshot",
+      "observed_at": "2027-02-20T16:28:00Z",
+      "facts": [
+        "All odds are fictional decimal prices for regulation time. Under 2.5 and 1X2 have full-win/full-loss settlement and no commission.",
+        "No player-event quotes are supplied. S6 and S7 are independent fictional publication origins."
+      ]
+    }
+  ],
+  "method": {
+    "goal_formula": "home = ((15/10) + (13/10))/2; away = ((10/10) + (12/10))/2",
+    "event_formula": "mean = observed count * forecast minutes / observed minutes; no central shrinkage or allocation scaling",
+    "team_formula": "sum each starter mean plus the collective replacement mean",
+    "corners_formula": "home = (54/10 + 48/10)/2; away = (45/10 + 52/10)/2",
+    "cards_formula": "team season yellow count / 10; separate supplied red-card assumptions",
+    "save_formula": "opposing SOT mean minus opposing goal mean under the supplied goal/SOT definition",
+    "distribution": "Independent Poisson goals. Separate Poisson event marginals used for screening; no joint combined-selection model. All ranges condition on fixed means and are uncalibrated.",
+    "sensitivity_scope": "Player tests change one stated sample, role or exposure while retaining the other assumptions. They are local sensitivity calculations, not complete rebuilt alternate-XI forecasts."
+  },
+  "players": {
+    "home": [
+      {
+        "id": "H02",
+        "name": "Adair",
+        "role": "LB",
+        "forecast_minutes": 90,
+        "observed_minutes": 900,
+        "observed_starts": 10,
+        "counts": {
+          "shots": 6,
+          "sot": 2,
+          "fouls_committed": 8,
+          "fouls_won": 12,
+          "tackles": 20
+        },
+        "means": {
+          "shots": 0.6,
+          "sot": 0.2,
+          "fouls_committed": 0.8,
+          "fouls_won": 1.2,
+          "tackles": 2.0
+        },
+        "source_ids": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "id": "H03",
+        "name": "Briar",
+        "role": "CB",
+        "forecast_minutes": 90,
+        "observed_minutes": 900,
+        "observed_starts": 10,
+        "counts": {
+          "shots": 4,
+          "sot": 1,
+          "fouls_committed": 10,
+          "fouls_won": 5,
+          "tackles": 8
+        },
+        "means": {
+          "shots": 0.4,
+          "sot": 0.1,
+          "fouls_committed": 1.0,
+          "fouls_won": 0.5,
+          "tackles": 0.8
+        },
+        "source_ids": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "id": "H04",
+        "name": "Colm",
+        "role": "CB",
+        "forecast_minutes": 90,
+        "observed_minutes": 900,
+        "observed_starts": 10,
+        "counts": {
+          "shots": 5,
+          "sot": 2,
+          "fouls_committed": 9,
+          "fouls_won": 6,
+          "tackles": 9
+        },
+        "means": {
+          "shots": 0.5,
+          "sot": 0.2,
+          "fouls_committed": 0.9,
+          "fouls_won": 0.6,
+          "tackles": 0.9
+        },
+        "source_ids": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "id": "H05",
+        "name": "Dane",
+        "role": "RB",
+        "forecast_minutes": 90,
+        "observed_minutes": 900,
+        "observed_starts": 10,
+        "counts": {
+          "shots": 4,
+          "sot": 1,
+          "fouls_committed": 9,
+          "fouls_won": 8,
+          "tackles": 18
+        },
+        "means": {
+          "shots": 0.4,
+          "sot": 0.1,
+          "fouls_committed": 0.9,
+          "fouls_won": 0.8,
+          "tackles": 1.8
+        },
+        "source_ids": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "id": "H06",
+        "name": "Ewan",
+        "role": "DM",
+        "forecast_minutes": 85,
+        "observed_minutes": 900,
+        "observed_starts": 10,
+        "counts": {
+          "shots": 6,
+          "sot": 1,
+          "fouls_committed": 18,
+          "fouls_won": 10,
+          "tackles": 28
+        },
+        "means": {
+          "shots": 0.5666666666666667,
+          "sot": 0.09444444444444444,
+          "fouls_committed": 1.7,
+          "fouls_won": 0.9444444444444444,
+          "tackles": 2.6444444444444444
+        },
+        "source_ids": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "id": "H07",
+        "name": "Fenn",
+        "role": "CM",
+        "forecast_minutes": 80,
+        "observed_minutes": 900,
+        "observed_starts": 10,
+        "counts": {
+          "shots": 12,
+          "sot": 3,
+          "fouls_committed": 13,
+          "fouls_won": 30,
+          "tackles": 22
+        },
+        "means": {
+          "shots": 1.0666666666666667,
+          "sot": 0.26666666666666666,
+          "fouls_committed": 1.1555555555555554,
+          "fouls_won": 2.6666666666666665,
+          "tackles": 1.9555555555555555
+        },
+        "source_ids": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "id": "H08",
+        "name": "Gray",
+        "role": "RW",
+        "forecast_minutes": 75,
+        "observed_minutes": 900,
+        "observed_starts": 10,
+        "counts": {
+          "shots": 25,
+          "sot": 9,
+          "fouls_committed": 8,
+          "fouls_won": 20,
+          "tackles": 10
+        },
+        "means": {
+          "shots": 2.0833333333333335,
+          "sot": 0.75,
+          "fouls_committed": 0.6666666666666666,
+          "fouls_won": 1.6666666666666667,
+          "tackles": 0.8333333333333334
+        },
+        "source_ids": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "id": "H09",
+        "name": "Holt",
+        "role": "AM",
+        "forecast_minutes": 75,
+        "observed_minutes": 900,
+        "observed_starts": 10,
+        "counts": {
+          "shots": 28,
+          "sot": 8,
+          "fouls_committed": 14,
+          "fouls_won": 17,
+          "tackles": 15
+        },
+        "means": {
+          "shots": 2.3333333333333335,
+          "sot": 0.6666666666666666,
+          "fouls_committed": 1.1666666666666667,
+          "fouls_won": 1.4166666666666667,
+          "tackles": 1.25
+        },
+        "source_ids": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "id": "H10",
+        "name": "Ivo",
+        "role": "LW",
+        "forecast_minutes": 80,
+        "observed_minutes": 900,
+        "observed_starts": 10,
+        "counts": {
+          "shots": 30,
+          "sot": 12,
+          "fouls_committed": 7,
+          "fouls_won": 18,
+          "tackles": 8
+        },
+        "means": {
+          "shots": 2.6666666666666665,
+          "sot": 1.0666666666666667,
+          "fouls_committed": 0.6222222222222222,
+          "fouls_won": 1.6,
+          "tackles": 0.7111111111111111
+        },
+        "source_ids": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "id": "H11",
+        "name": "Jory",
+        "role": "ST",
+        "forecast_minutes": 70,
+        "observed_minutes": 900,
+        "observed_starts": 10,
+        "counts": {
+          "shots": 24,
+          "sot": 9,
+          "fouls_committed": 16,
+          "fouls_won": 10,
+          "tackles": 3
+        },
+        "means": {
+          "shots": 1.8666666666666667,
+          "sot": 0.7,
+          "fouls_committed": 1.2444444444444445,
+          "fouls_won": 0.7777777777777778,
+          "tackles": 0.23333333333333334
+        },
+        "source_ids": [
+          "S2",
+          "S4"
+        ]
+      }
+    ],
+    "away": [
+      {
+        "id": "A02",
+        "name": "Keir",
+        "role": "RB",
+        "forecast_minutes": 80,
+        "observed_minutes": 900,
+        "observed_starts": 10,
+        "counts": {
+          "shots": 3,
+          "sot": 1,
+          "fouls_committed": 14,
+          "fouls_won": 5,
+          "tackles": 25
+        },
+        "means": {
+          "shots": 0.26666666666666666,
+          "sot": 0.08888888888888889,
+          "fouls_committed": 1.2444444444444445,
+          "fouls_won": 0.4444444444444444,
+          "tackles": 2.2222222222222223
+        },
+        "source_ids": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "id": "A03",
+        "name": "Linden",
+        "role": "CB",
+        "forecast_minutes": 90,
+        "observed_minutes": 900,
+        "observed_starts": 10,
+        "counts": {
+          "shots": 3,
+          "sot": 1,
+          "fouls_committed": 10,
+          "fouls_won": 6,
+          "tackles": 12
+        },
+        "means": {
+          "shots": 0.3,
+          "sot": 0.1,
+          "fouls_committed": 1.0,
+          "fouls_won": 0.6,
+          "tackles": 1.2
+        },
+        "source_ids": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "id": "A04",
+        "name": "Marlow",
+        "role": "CB",
+        "forecast_minutes": 90,
+        "observed_minutes": 900,
+        "observed_starts": 10,
+        "counts": {
+          "shots": 5,
+          "sot": 2,
+          "fouls_committed": 11,
+          "fouls_won": 6,
+          "tackles": 10
+        },
+        "means": {
+          "shots": 0.5,
+          "sot": 0.2,
+          "fouls_committed": 1.1,
+          "fouls_won": 0.6,
+          "tackles": 1.0
+        },
+        "source_ids": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "id": "A05",
+        "name": "Niall",
+        "role": "LB",
+        "forecast_minutes": 90,
+        "observed_minutes": 900,
+        "observed_starts": 10,
+        "counts": {
+          "shots": 4,
+          "sot": 2,
+          "fouls_committed": 10,
+          "fouls_won": 12,
+          "tackles": 23
+        },
+        "means": {
+          "shots": 0.4,
+          "sot": 0.2,
+          "fouls_committed": 1.0,
+          "fouls_won": 1.2,
+          "tackles": 2.3
+        },
+        "source_ids": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "id": "A06",
+        "name": "Oran",
+        "role": "DM",
+        "forecast_minutes": 85,
+        "observed_minutes": 900,
+        "observed_starts": 10,
+        "counts": {
+          "shots": 10,
+          "sot": 2,
+          "fouls_committed": 16,
+          "fouls_won": 12,
+          "tackles": 25
+        },
+        "means": {
+          "shots": 0.9444444444444444,
+          "sot": 0.18888888888888888,
+          "fouls_committed": 1.511111111111111,
+          "fouls_won": 1.1333333333333333,
+          "tackles": 2.361111111111111
+        },
+        "source_ids": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "id": "A07",
+        "name": "Perrin",
+        "role": "CM",
+        "forecast_minutes": 80,
+        "observed_minutes": 900,
+        "observed_starts": 10,
+        "counts": {
+          "shots": 15,
+          "sot": 4,
+          "fouls_committed": 12,
+          "fouls_won": 19,
+          "tackles": 23
+        },
+        "means": {
+          "shots": 1.3333333333333333,
+          "sot": 0.35555555555555557,
+          "fouls_committed": 1.0666666666666667,
+          "fouls_won": 1.6888888888888889,
+          "tackles": 2.0444444444444443
+        },
+        "source_ids": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "id": "A08",
+        "name": "Quinn",
+        "role": "RW",
+        "forecast_minutes": 75,
+        "observed_minutes": 900,
+        "observed_starts": 10,
+        "counts": {
+          "shots": 25,
+          "sot": 8,
+          "fouls_committed": 9,
+          "fouls_won": 16,
+          "tackles": 11
+        },
+        "means": {
+          "shots": 2.0833333333333335,
+          "sot": 0.6666666666666666,
+          "fouls_committed": 0.75,
+          "fouls_won": 1.3333333333333333,
+          "tackles": 0.9166666666666666
+        },
+        "source_ids": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "id": "A09",
+        "name": "Rafe",
+        "role": "AM",
+        "forecast_minutes": 90,
+        "observed_minutes": 900,
+        "observed_starts": 10,
+        "counts": {
+          "shots": 35,
+          "sot": 10,
+          "fouls_committed": 12,
+          "fouls_won": 15,
+          "tackles": 13
+        },
+        "means": {
+          "shots": 3.5,
+          "sot": 1.0,
+          "fouls_committed": 1.2,
+          "fouls_won": 1.5,
+          "tackles": 1.3
+        },
+        "source_ids": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "id": "A10",
+        "name": "Soren",
+        "role": "LW",
+        "forecast_minutes": 75,
+        "observed_minutes": 900,
+        "observed_starts": 10,
+        "counts": {
+          "shots": 23,
+          "sot": 8,
+          "fouls_committed": 10,
+          "fouls_won": 18,
+          "tackles": 12
+        },
+        "means": {
+          "shots": 1.9166666666666667,
+          "sot": 0.6666666666666666,
+          "fouls_committed": 0.8333333333333334,
+          "fouls_won": 1.5,
+          "tackles": 1.0
+        },
+        "source_ids": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "id": "A11",
+        "name": "Tobin",
+        "role": "ST",
+        "forecast_minutes": 70,
+        "observed_minutes": 900,
+        "observed_starts": 10,
+        "counts": {
+          "shots": 24,
+          "sot": 8,
+          "fouls_committed": 18,
+          "fouls_won": 8,
+          "tackles": 4
+        },
+        "means": {
+          "shots": 1.8666666666666667,
+          "sot": 0.6222222222222222,
+          "fouls_committed": 1.4,
+          "fouls_won": 0.6222222222222222,
+          "tackles": 0.3111111111111111
+        },
+        "source_ids": [
+          "S2",
+          "S4"
+        ]
+      }
+    ]
+  },
+  "replacements": {
+    "home": {
+      "forecast_minutes": 75,
+      "observed_minutes": 750,
+      "counts": {
+        "shots": 16,
+        "sot": 5,
+        "fouls_committed": 20,
+        "fouls_won": 12,
+        "tackles": 13
+      },
+      "allocation": [
+        {
+          "name": "Alder",
+          "role": "CM",
+          "minutes": 25
+        },
+        {
+          "name": "Gale",
+          "role": "wing",
+          "minutes": 30
+        },
+        {
+          "name": "Tate",
+          "role": "ST",
+          "minutes": 20
+        }
+      ],
+      "source_ids": [
+        "S2",
+        "S4"
+      ],
+      "means": {
+        "shots": 1.6,
+        "sot": 0.5,
+        "fouls_committed": 2.0,
+        "fouls_won": 1.2,
+        "tackles": 1.3
+      }
+    },
+    "away": {
+      "forecast_minutes": 75,
+      "observed_minutes": 1500,
+      "counts": {
+        "shots": 36,
+        "sot": 11,
+        "fouls_committed": 60,
+        "fouls_won": 24,
+        "tackles": 28
+      },
+      "allocation": [
+        {
+          "name": "Ulan",
+          "role": "CM",
+          "minutes": 20
+        },
+        {
+          "name": "Venn",
+          "role": "wing",
+          "minutes": 35
+        },
+        {
+          "name": "Yale",
+          "role": "ST",
+          "minutes": 20
+        }
+      ],
+      "source_ids": [
+        "S2",
+        "S4"
+      ],
+      "means": {
+        "shots": 1.8,
+        "sot": 0.55,
+        "fouls_committed": 3.0,
+        "fouls_won": 1.2,
+        "tackles": 1.4
+      }
+    }
+  },
+  "teams": {
+    "home": {
+      "means": {
+        "shots": 14.083333333333334,
+        "sot": 4.644444444444444,
+        "fouls_committed": 12.155555555555555,
+        "fouls_won": 13.372222222222222,
+        "tackles": 14.427777777777779,
+        "corners": 5.1,
+        "yellow_cards": 2.0,
+        "red_cards": 0.05,
+        "free_kicks_for": 15.605555555555556,
+        "free_kicks_against": 13.275555555555554
+      },
+      "source_ids": [
+        "S2",
+        "S3",
+        "S5"
+      ],
+      "starter_minutes": 825,
+      "replacement_minutes": 75,
+      "unattributed_opponent_fouls": 0.7333333333333343,
+      "ranges_10_90": {
+        "shots": [
+          9,
+          19
+        ],
+        "sot": [
+          2,
+          7
+        ],
+        "fouls_committed": [
+          8,
+          17
+        ],
+        "fouls_won": [
+          9,
+          18
+        ],
+        "tackles": [
+          10,
+          19
+        ],
+        "corners": [
+          2,
+          8
+        ],
+        "yellow_cards": [
+          0,
+          4
+        ],
+        "red_cards": [
+          0,
+          0
+        ],
+        "free_kicks_for": [
+          11,
+          21
+        ],
+        "free_kicks_against": [
+          9,
+          18
+        ]
+      },
+      "goalkeeper": {
+        "id": "H01",
+        "name": "Ansel",
+        "forecast_minutes": 90,
+        "observed_minutes": 900,
+        "observed_saves": 36,
+        "save_mean": 3.5388888888888883,
+        "clean_sheet_probability": 0.33287108369807955,
+        "source_ids": [
+          "S1",
+          "S2"
+        ],
+        "save_range_10_90": [
+          1,
+          6
+        ]
+      }
+    },
+    "away": {
+      "means": {
+        "shots": 14.911111111111111,
+        "sot": 4.638888888888888,
+        "fouls_committed": 14.105555555555556,
+        "fouls_won": 11.822222222222221,
+        "tackles": 16.055555555555554,
+        "corners": 4.85,
+        "yellow_cards": 2.5,
+        "red_cards": 0.08,
+        "free_kicks_for": 13.275555555555554,
+        "free_kicks_against": 15.605555555555556
+      },
+      "source_ids": [
+        "S2",
+        "S3",
+        "S5"
+      ],
+      "starter_minutes": 825,
+      "replacement_minutes": 75,
+      "unattributed_opponent_fouls": 0.3333333333333339,
+      "ranges_10_90": {
+        "shots": [
+          10,
+          20
+        ],
+        "sot": [
+          2,
+          7
+        ],
+        "fouls_committed": [
+          9,
+          19
+        ],
+        "fouls_won": [
+          8,
+          16
+        ],
+        "tackles": [
+          11,
+          21
+        ],
+        "corners": [
+          2,
+          8
+        ],
+        "yellow_cards": [
+          1,
+          5
+        ],
+        "red_cards": [
+          0,
+          0
+        ],
+        "free_kicks_for": [
+          9,
+          18
+        ],
+        "free_kicks_against": [
+          11,
+          21
+        ]
+      },
+      "goalkeeper": {
+        "id": "A01",
+        "name": "Wynn",
+        "forecast_minutes": 90,
+        "observed_minutes": 900,
+        "observed_saves": 40,
+        "save_mean": 3.244444444444444,
+        "clean_sheet_probability": 0.2465969639416065,
+        "source_ids": [
+          "S1",
+          "S2"
+        ],
+        "save_range_10_90": [
+          1,
+          6
+        ]
+      }
+    }
+  },
+  "goal_scenarios": [
+    {
+      "id": "central",
+      "basis": "Mean of team xG for and opponent xG against; no other numerical adjustment.",
+      "scenario_probability": null,
+      "result": {
+        "means": {
+          "home": 1.4,
+          "away": 1.1
+        },
+        "one_x_two": {
+          "home": 0.438042706920536,
+          "draw": 0.26634485427468785,
+          "away": 0.2956124388047762
+        },
+        "top_scores": [
+          {
+            "home": 1,
+            "away": 1,
+            "probability": 0.12641089788080415
+          },
+          {
+            "home": 1,
+            "away": 0,
+            "probability": 0.11491899807345832
+          },
+          {
+            "home": 0,
+            "away": 1,
+            "probability": 0.09029349848628869
+          },
+          {
+            "home": 2,
+            "away": 1,
+            "probability": 0.0884876285165629
+          },
+          {
+            "home": 0,
+            "away": 0,
+            "probability": 0.0820849986238988
+          },
+          {
+            "home": 2,
+            "away": 0,
+            "probability": 0.08044329865142082
+          },
+          {
+            "home": 1,
+            "away": 2,
+            "probability": 0.06952599383444229
+          },
+          {
+            "home": 0,
+            "away": 2,
+            "probability": 0.04966142416745878
+          }
+        ],
+        "over_goals": {
+          "1.5": 0.7127025048163542,
+          "2.5": 0.4561868841166704,
+          "3.5": 0.24242386686693396
+        },
+        "btts": 0.5026169509842128,
+        "clean_sheets": {
+          "home": 0.33287108369807955,
+          "away": 0.2465969639416065
+        }
+      }
+    },
+    {
+      "id": "equal_strength",
+      "basis": "Illustrative redistribution of strength, with total goal intensity held at 2.5.",
+      "scenario_probability": null,
+      "result": {
+        "means": {
+          "home": 1.25,
+          "away": 1.25
+        },
+        "one_x_two": {
+          "home": 0.36497677919389865,
+          "draw": 0.27004644161220276,
+          "away": 0.36497677919389865
+        },
+        "top_scores": [
+          {
+            "home": 1,
+            "away": 1,
+            "probability": 0.12825781034984188
+          },
+          {
+            "home": 0,
+            "away": 1,
+            "probability": 0.1026062482798735
+          },
+          {
+            "home": 1,
+            "away": 0,
+            "probability": 0.1026062482798735
+          },
+          {
+            "home": 0,
+            "away": 0,
+            "probability": 0.0820849986238988
+          },
+          {
+            "home": 1,
+            "away": 2,
+            "probability": 0.08016113146865117
+          },
+          {
+            "home": 2,
+            "away": 1,
+            "probability": 0.08016113146865117
+          },
+          {
+            "home": 0,
+            "away": 2,
+            "probability": 0.06412890517492094
+          },
+          {
+            "home": 2,
+            "away": 0,
+            "probability": 0.06412890517492094
+          }
+        ],
+        "over_goals": {
+          "1.5": 0.7127025048163542,
+          "2.5": 0.4561868841166704,
+          "3.5": 0.24242386686693396
+        },
+        "btts": 0.5090754049035185,
+        "clean_sheets": {
+          "home": 0.2865047968601901,
+          "away": 0.2865047968601901
+        }
+      }
+    },
+    {
+      "id": "home_strength",
+      "basis": "Second illustrative redistribution of strength, total 2.5.",
+      "scenario_probability": null,
+      "result": {
+        "means": {
+          "home": 1.55,
+          "away": 0.95
+        },
+        "one_x_two": {
+          "home": 0.5130489666976064,
+          "draw": 0.2554415236337371,
+          "away": 0.23150950966865652
+        },
+        "top_scores": [
+          {
+            "home": 1,
+            "away": 0,
+            "probability": 0.12723174786704314
+          },
+          {
+            "home": 1,
+            "away": 1,
+            "probability": 0.12087016047369098
+          },
+          {
+            "home": 2,
+            "away": 0,
+            "probability": 0.09860460459695844
+          },
+          {
+            "home": 2,
+            "away": 1,
+            "probability": 0.09367437436711051
+          },
+          {
+            "home": 0,
+            "away": 0,
+            "probability": 0.0820849986238988
+          },
+          {
+            "home": 0,
+            "away": 1,
+            "probability": 0.07798074869270386
+          },
+          {
+            "home": 1,
+            "away": 2,
+            "probability": 0.05741332622500321
+          },
+          {
+            "home": 3,
+            "away": 0,
+            "probability": 0.0509457123750952
+          }
+        ],
+        "over_goals": {
+          "1.5": 0.7127025048163542,
+          "2.5": 0.4561868841166704,
+          "3.5": 0.24242386686693396
+        },
+        "btts": 0.4830960013426545,
+        "clean_sheets": {
+          "home": 0.38674102345450123,
+          "away": 0.21224797382674304
+        }
+      }
+    },
+    {
+      "id": "higher_total",
+      "basis": "Increase both central goal means by 15 percent; analyst stress with no assigned scenario probability.",
+      "scenario_probability": null,
+      "result": {
+        "means": {
+          "home": 1.61,
+          "away": 1.265
+        },
+        "one_x_two": {
+          "home": 0.4545126870397574,
+          "draw": 0.24488821574498384,
+          "away": 0.30059909721525885
+        },
+        "top_scores": [
+          {
+            "home": 1,
+            "away": 1,
+            "probability": 0.11489993052036813
+          },
+          {
+            "home": 2,
+            "away": 1,
+            "probability": 0.09249444406889636
+          },
+          {
+            "home": 1,
+            "away": 0,
+            "probability": 0.09082998460108153
+          },
+          {
+            "home": 2,
+            "away": 0,
+            "probability": 0.07311813760387065
+          },
+          {
+            "home": 1,
+            "away": 2,
+            "probability": 0.07267420605413284
+          },
+          {
+            "home": 0,
+            "away": 1,
+            "probability": 0.07136641647227834
+          },
+          {
+            "home": 2,
+            "away": 2,
+            "probability": 0.05850273587357695
+          },
+          {
+            "home": 0,
+            "away": 0,
+            "probability": 0.05641613950377735
+          }
+        ],
+        "over_goals": {
+          "1.5": 0.7813874594228627,
+          "2.5": 0.548230132879908,
+          "3.5": 0.3247876949429096
+        },
+        "btts": 0.5742892292881095,
+        "clean_sheets": {
+          "home": 0.28223929614052334,
+          "away": 0.1998876140751445
+        }
+      }
+    }
+  ],
+  "selected_event_calculations": [
+    {
+      "player_id": "H07",
+      "metric": "fouls_won",
+      "threshold": 2,
+      "central_mean": 2.6666666666666665,
+      "central_probability": 0.7452273455163944,
+      "fair_odds": 1.3418723910447283,
+      "scenarios": [
+        {
+          "id": "recent_300_minutes",
+          "observed_count": 10,
+          "observed_minutes": 300,
+          "forecast_minutes": 80,
+          "mean": 2.6666666666666665,
+          "probability": 0.7452273455163944
+        },
+        {
+          "id": "earlier_600_minutes",
+          "observed_count": 20,
+          "observed_minutes": 600,
+          "forecast_minutes": 80,
+          "mean": 2.6666666666666665,
+          "probability": 0.7452273455163944
+        },
+        {
+          "id": "65_future_minutes",
+          "observed_count": 30,
+          "observed_minutes": 900,
+          "forecast_minutes": 65,
+          "mean": 2.1666666666666665,
+          "probability": 0.6372303273564889
+        }
+      ]
+    },
+    {
+      "player_id": "H11",
+      "metric": "sot",
+      "threshold": 1,
+      "central_mean": 0.7,
+      "central_probability": 0.5034146962085905,
+      "fair_odds": 1.9864338636344634,
+      "scenarios": [
+        {
+          "id": "recent_four_starts",
+          "observed_count": 1,
+          "observed_minutes": 360,
+          "forecast_minutes": 70,
+          "mean": 0.19444444444444445,
+          "probability": 0.1767080845742196
+        },
+        {
+          "id": "earlier_six_starts",
+          "observed_count": 8,
+          "observed_minutes": 540,
+          "forecast_minutes": 70,
+          "mean": 1.037037037037037,
+          "probability": 0.6454964918602424
+        },
+        {
+          "id": "60_future_minutes",
+          "observed_count": 9,
+          "observed_minutes": 900,
+          "forecast_minutes": 60,
+          "mean": 0.6,
+          "probability": 0.4511883639059736
+        }
+      ]
+    },
+    {
+      "player_id": "A02",
+      "metric": "tackles",
+      "threshold": 2,
+      "central_mean": 2.2222222222222223,
+      "central_probability": 0.6508141473961133,
+      "fair_odds": 1.536536972960665,
+      "scenarios": [
+        {
+          "id": "exclude_7_tackle_match",
+          "observed_count": 18,
+          "observed_minutes": 810,
+          "forecast_minutes": 80,
+          "mean": 1.7777777777777777,
+          "probability": 0.5305185683164831
+        },
+        {
+          "id": "70_future_minutes",
+          "observed_count": 25,
+          "observed_minutes": 900,
+          "forecast_minutes": 70,
+          "mean": 1.9444444444444444,
+          "probability": 0.578748100778687
+        }
+      ]
+    },
+    {
+      "player_id": "A09",
+      "metric": "shots",
+      "threshold": 3,
+      "central_mean": 3.5,
+      "central_probability": 0.6791528011378659,
+      "fair_odds": 1.47242269828613,
+      "scenarios": [
+        {
+          "id": "deeper_role_sample",
+          "observed_count": 9,
+          "observed_minutes": 600,
+          "forecast_minutes": 90,
+          "mean": 1.35,
+          "probability": 0.15455269996858623
+        },
+        {
+          "id": "75_future_minutes",
+          "observed_count": 35,
+          "observed_minutes": 900,
+          "forecast_minutes": 75,
+          "mean": 2.9166666666666665,
+          "probability": 0.5578830141586832
+        }
+      ]
+    },
+    {
+      "player_id": "H10",
+      "metric": "shots",
+      "threshold": 2,
+      "central_mean": 2.6666666666666665,
+      "central_probability": 0.7452273455163944,
+      "fair_odds": 1.3418723910447283,
+      "scenarios": [
+        {
+          "id": "70_future_minutes",
+          "observed_count": 30,
+          "observed_minutes": 900,
+          "forecast_minutes": 70,
+          "mean": 2.3333333333333335,
+          "probability": 0.6767601071186498
+        }
+      ]
+    },
+    {
+      "player_id": "H06",
+      "metric": "fouls_committed",
+      "threshold": 2,
+      "central_mean": 1.7,
+      "central_probability": 0.5067544850576164,
+      "fair_odds": 1.9733421794704058,
+      "scenarios": [
+        {
+          "id": "recent_300_minutes",
+          "observed_count": 6,
+          "observed_minutes": 300,
+          "forecast_minutes": 85,
+          "mean": 1.7,
+          "probability": 0.5067544850576164
+        },
+        {
+          "id": "75_future_minutes",
+          "observed_count": 18,
+          "observed_minutes": 900,
+          "forecast_minutes": 75,
+          "mean": 1.5,
+          "probability": 0.44217459962892547
+        }
+      ]
+    }
+  ],
+  "market": {
+    "source_id": "S8",
+    "one_x_two_prices": {
+      "home": 2.25,
+      "draw": 3.4,
+      "away": 3.6
+    },
+    "overround": 0.016339869281045694,
+    "margin_removed_probabilities": {
+      "home": 0.43729903536977494,
+      "draw": 0.2893890675241158,
+      "away": 0.27331189710610937
+    },
+    "under_2_5": {
+      "price": 1.95,
+      "break_even_probability": 0.5128205128205129,
+      "central_probability": 0.5438131158833296,
+      "central_unit_expected_return": 0.060435575972492606,
+      "higher_total_probability": 0.45176986712009204,
+      "higher_total_unit_expected_return": -0.11904875911582058
+    },
+    "player_prices": null
+  },
+  "unresolved": {
+    "starting_probabilities": "Not supplied within the scenario.",
+    "alternate_xi": "Rafe deeper and Tate starting are discussed alternatives; no complete alternate-XI numeric forecast is supplied.",
+    "source_authentication": "Sources are explicitly synthetic packet records.",
+    "calibration": "No historical calibration results are supplied."
+  }
+}

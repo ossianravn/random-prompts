@@ -3,7 +3,9 @@
 ## Contents
 
 - Full report contract
+- Evidence-ranked interpretation
 - Presentation and interpretation
+- Reader-usefulness check
 - Confirmed-lineup update procedure
 
 Reviewing a forecast after its match, and evaluating forecasts across matches,
@@ -12,9 +14,10 @@ are covered in the [post-match review guide](post-match-review.md).
 ## Full report contract
 
 An ordinary fixture research/forecast request selects the full report described
-here, including a short prompt with only a match link or expected XI. Cover the
-following in a readable order. Combine sections where that improves flow; keep
-all substantive units. Explicitly focused requests use their selected subset.
+here, including a short prompt with only a match link or expected XI. Draft from
+the [forecast template](../assets/forecast-template.md). Adapt section order to
+the match while preserving each substantive unit and its explanation. Explicitly
+focused requests use their selected subset.
 
 1. **Main assessment.** Outcome lean, rounded 1/X/2 if justified, main score
    assessment, strongest player/event findings, and decisive condition.
@@ -51,7 +54,7 @@ in focused mode adapt them to the explicit request:
 | Player | Role / expected minutes | Shots | SOT | FC | FW | Tackles | Material condition |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 
-| Event and threshold | Estimated probability | Fair odds | Observed odds and time | Interpretation / settlement |
+| Event and threshold | Central probability / fair odds | Evidence and tested alternative | Comparable price / time / terms | Interpretation |
 | --- | --- | --- | --- | --- |
 
 Cover the two keepers separately. State their expected saves and clean-sheet
@@ -68,10 +71,8 @@ materially affects a shortlisted probability. Keep uncertain priors and bench
 assumptions visible in the model explanation.
 
 Include substantive interpretations of the leading shot/SOT, foul-won,
-foul-committed and tackle candidates. Explain the measured rate, expected minutes,
-opponent interaction and main uncertainty for the candidates that matter most.
-Rank the strength of the evidence as well as the estimated event probability.
-The table gives coverage; these explanations make its strongest findings useful.
+foul-committed and tackle candidates using the explanation unit below. Cover a
+category's limitations when its evidence supports only a conditional finding.
 
 For predicted XIs, label the base tables conditional on those players starting.
 Identify plausible selection changes and their consequences. Reconcile starter
@@ -93,6 +94,39 @@ For a slate, put all fixtures in an overview with status, time, outcome, score,
 and selected events. Expand each enough to explain its decisive evidence and
 conditions. Keep the fixture set complete; allocate deeper analysis where new
 evidence can most change the decision.
+
+## Evidence-ranked interpretation
+
+For each leading result or player finding, write a connected explanation that
+lets the reader assess the conclusion:
+
+1. **Observed basis:** the decisive count/rate, denominator and relevant period.
+2. **Applicability:** why that sample fits the expected role and minutes; identify
+   changed roles, influential cameos, outliers or sparse samples when material.
+3. **Matchup:** the observed opponent interaction that could affect events or
+   exposure. Label tactical inference and the judgment behind any adjustment.
+4. **Forecast:** the resulting mean or threshold probability and the relevant
+   condition, with the important raw-to-adjusted change where it matters.
+5. **Challenge and consequence:** the plausible alternative most capable of
+   changing the finding; its changed inputs, calculated effect and implication
+   for strength, ranking or price assessment.
+
+Use the uncertainty appropriate to the finding. A future-minutes comparison
+addresses exposure; changing a historical sample addresses rate uncertainty.
+When both matter, test them separately before combining them. A direction-only
+alternative remains labeled as such. Explain its limitation without inventing
+a numerical effect. Demonstrated stability is useful evidence too.
+
+Prioritize the shortlist by support for the sample, role and exposure, stability
+under the relevant alternatives, and price where comparable. Retain the central
+probability as a separate property: different thresholds have different base
+rates. Explain why a seemingly attractive candidate is downgraded when that is
+one of the match's important findings. A tactical story supplies a mechanism;
+its numerical effect still needs an evidence basis.
+
+Read the [worked examples](worked-examples.md) before synthesizing the findings.
+They demonstrate this explanation pattern with synthetic data. Use current
+fixture evidence for the actual report and retain its own model assumptions.
 
 ## Presentation and interpretation
 
@@ -126,8 +160,35 @@ count. Review the actual draft against the full-mode contract before finalizing.
 
 Use the host's supported citation format, or direct links to pages actually read.
 The completed report must stand on its own without requiring earlier commentary,
-an older report, or an attached calculation file. Provide files when useful or
-requested while retaining the main findings and reasoning in chat.
+an older report, or an attached calculation file. In full mode the final response
+contains the developed match and player analysis, including complete forecast
+tables and decisive explanations. A saved report can accompany it; raw source
+rows and full-precision calculation objects can sit in its appendix. Follow an
+explicit user request for a summary or file-only delivery. When a real interface
+limit prevents full inline delivery, provide an accessible complete report and
+retain the decisive evidence, interpretation and conditions in chat, stating the
+delivery limitation. Use the host's file-link mechanism for deliverables.
+
+## Reader-usefulness check
+
+After the evidence review and calculations, read the final draft as a user who
+has only this report. The coordinator can perform this pass; an available
+reviewer can identify consequential gaps. Check:
+
+- The main result follows from specific evidence and includes the strongest
+  credible competing explanation.
+- The leading player findings expose the measured basis, relevant role/minutes
+  and the uncertainty that most affects their interpretation.
+- A material sensitivity changes the conclusion or demonstrates its stability;
+  the opening and shortlist reflect that result.
+- Player-row conditions and unresolved fields remain visible beside the estimates.
+- Headline numbers, table values and price judgments match the final reviewed
+  calculation and its conditions after rounding.
+- The complete requested scope is delivered through usable text and links.
+
+Repair missing explanation from the evidence record. Reopen targeted research
+only where the missing support could change the conclusion. Record material
+review findings and their resolution in the working record.
 
 ## Confirmed-lineup update procedure
 
@@ -157,3 +218,4 @@ Check all totals and related market recommendations again. Refresh material
 prices and match status. Deliver a complete revised report with a short opening
 account of the material changes; avoid a patch list that depends on the earlier
 answer. Label earlier source forecasts whose assumed lineups are now outdated.
+

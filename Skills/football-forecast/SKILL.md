@@ -23,6 +23,11 @@ practical implications can be checked. Preserve the distinction between observed
 facts, published predictions, and your own estimates. Respond in the user's
 language. The default is the complete match-and-player report below.
 
+In full mode, deliver the developed analysis in the final response: explain the
+evidence that determines the result assessment and the ranking of player findings.
+Use the forecast template to carry that reasoning alongside the numerical tables.
+The user's explicit scope and presentation preferences govern the workflow.
+
 Carry forward the user's accepted scope, definitions, and preferences from the
 conversation. For each new fixture, refresh match-specific evidence and construct
 its own inputs; retain earlier numerical assumptions only with a current basis.
@@ -76,19 +81,29 @@ Never describe a calculation or test as executed when it was only proposed.
 
 ## Resources and load conditions
 
-For full mode, read the research protocol, agent briefs, team model, player events,
-and output guide **before collecting evidence**. Start the working record with
-the coverage contract. Read the calculation guide when calculations begin. Focused
-mode uses the applicable subset. Review mode reads the post-match review guide
-and its two templates. These load decisions follow the scope above.
+For full mode, start the working record with the coverage contract and read the
+forecast template so the intended deliverable is visible from the start. Load
+the detailed guides at the stages below; a worker reads the guides relevant to
+its assignment. Keep the coverage contract available throughout the task.
+Focused mode uses the applicable subset. Review mode reads the post-match review
+guide and its two templates.
+
+| Stage | Work product | Read before doing this work |
+| --- | --- | --- |
+| Establish scope and assignments | Fixture, cutoff, coverage and owners | Forecast template; agent briefs when delegating |
+| Collect and select evidence | Comparable observations, samples, roles and gaps | Research protocol; team model for team sample selection; player events for player/referee samples and event definitions |
+| Calculate and challenge | Inputs, distributions, material alternatives and review resolutions | Team model, player events and calculation tools as applicable; agent briefs for independent challenge |
+| Synthesize and deliver | Ranked findings and complete reader-facing report | Output guide, forecast template and worked examples |
 
 | Resource | Read or run when |
 | --- | --- |
 | [Research protocol](references/research-protocol.md) | Before gathering evidence for a new fixture or slate |
 | [Agent briefs](references/agent-briefs.md) | Before delegating research or independent review |
-| [Team model](references/team-model.md) | Before numerical result, score, or team-event forecasts |
-| [Player events](references/player-events.md) | Before player forecasts, referee effects, or foul/free-kick/tackle interpretation |
+| [Team model](references/team-model.md) | Before selecting team samples or producing result, score, or team-event forecasts |
+| [Player events](references/player-events.md) | Before collecting player/referee samples, interpreting event definitions, or producing player forecasts |
 | [Output and updates](references/output-and-updates.md) | Before writing a full report or applying lineup changes |
+| [Forecast template](assets/forecast-template.md) | At the start of full mode and when drafting; adapt headings while preserving substantive coverage |
+| [Worked examples](references/worked-examples.md) | Before synthesizing leading findings; use their reasoning pattern with this fixture's own evidence |
 | [Post-match review](references/post-match-review.md) | Before reviewing a finished match against an earlier forecast, folding saved learnings files into this skill, or evaluating a set of forecasts |
 | [Calculation tools](references/calculation-tools.md) | Before running `scripts/forecast_math.py`; contains exact input contracts and examples |
 | [Working record](assets/working-record.md) | Maintain for full mode; use relevant fields for focused mode |
@@ -96,6 +111,7 @@ and its two templates. These load decisions follow the scope above.
 | [Learnings template](assets/learnings-template.md) | When writing the learnings file for a reviewed match |
 | [Behavioral cases](evals/evals.json) and [trigger cases](evals/trigger-evals.json) | When evaluating or changing this skill, rather than researching a live fixture |
 | [Research evaluation](evals/research-evaluation.md) | When validating autonomous research from a short prompt; keep its rubric outside the tested agent's task |
+| [Report synthesis evaluation](evals/report-synthesis-evaluation.md) | When comparing writing from frozen evidence; keep evaluator guidance outside the tested writer's task |
 | `evals/test_forecast_math.py` | Run after changing numerical code |
 
 ## 1. Fix the match, cutoff, and coverage
@@ -116,6 +132,10 @@ as proxies where appropriate. Ask about an unresolved identity only if it change
 the analysis materially; complete the useful independent work first.
 
 Keep the evidence cutoff and match status visible in your working record.
+Record the skill path/revision, host, model/settings and available research,
+calculation and delegation capabilities when exposed. Mark unavailable runtime
+details unknown. Record the presentation mode and any material inherited constraint
+that changes delivery, so later comparisons can identify the effective setup.
 Historical reconstructions require inputs demonstrably available before the
 chosen cutoff. Once kickoff passes, either timestamp a genuinely in-play analysis
 or identify what remains a pre-match assessment. A finished match is an observed
@@ -298,20 +318,47 @@ Keep evidence strength visible beside estimates driven by tiny or changed-role
 samples. Reconciled totals establish accounting consistency; the inputs and
 allocation method still need an evidence basis.
 
-## 8. Review, refresh, and deliver
+## 8. Review evidence, synthesize, and deliver
+
+### Evidence completion and independent challenge
 
 Ask an independent reviewer, where available, to identify the strongest failure
 case, unsupported input, stale source, and numerical contradiction. Supply the
 working record and draft numbers without coaching the desired conclusion.
 Resolve fixable findings and rerun affected calculations.
 
+In full mode, compare the evidence record with the full-mode coverage contract. Verify both
+XIs; both ten-player samples; team, keeper and bench projections; investigated
+referee/forecast/market evidence; reproducible calculations; tactical consequences;
+competing case and sensitivity; and reconciled minutes/counts. Repair pending
+units with targeted research. Carry local evidence gaps with their exact scope,
+attempted sources and effect on the forecast. An entire unresearched player or
+team-event section remains pending work.
+In focused mode, apply this check to the user's selected scope.
+
+### Final refresh
+
 Immediately before delivery, refresh only volatile decisive facts: match status,
 confirmed XI, late withdrawals, referee changes where relevant, and quoted prices.
 Update the cutoff and all dependent forecasts. Keep the last actually verified
 timestamp when a refresh fails.
 
-Follow the output guide. Lead with the outcome lean, main score assessment, and
-strongest player/event findings. Explain the evidence and model enough that the
+### Synthesize the findings
+
+Use the reviewed record to decide which result and player findings deserve
+attention. Separate a high event probability from strong evidence and a favorable
+price. For each leading finding, connect the measured sample, role/exposure,
+opponent interaction, calculated result and consequential sensitivity. Explain
+what the alternative changes about its strength, ranking or interpretation.
+
+Identify the best-supported findings, the appealing estimates weakened by review,
+and the selection changes that could alter them. Update the opening, shortlist
+and affected explanations together when analysis changes a conclusion. Consult
+the worked examples for this reasoning pattern; use this fixture's own inputs.
+
+Follow the output guide and use the forecast template for full mode. Lead with
+the outcome lean, main score assessment, and strongest player/event findings
+within the requested scope. Explain the evidence and model enough that the
 report stands on its own. Cite factual inputs close to their claims using the
 host's citation format or direct URLs. Keep conditions beside the affected
 forecast and use rounded probabilities consistent with input quality.
@@ -319,22 +366,24 @@ forecast and use rounded probabilities consistent with input quality.
 A confirmed-XI update is a complete revised report with a short account of the
 material changes. Preserve the original timestamped forecast for evaluation.
 
-### Completion gate
+### Reader-usefulness and delivery check
 
-Before finalizing full mode, compare the actual draft and evidence record with
-the full-mode coverage contract. Verify both XIs; both ten-player event tables;
-team, keeper and bench projections; investigated referee/forecast/market evidence;
-reproducible calculations; tactical consequences; competing case and sensitivity;
-reconciled minutes/counts; and last verified status. Repair pending units with
-targeted research. Local evidence gaps may remain with their exact scope, attempted
-sources and effect on the forecast stated. An entire unresearched player or
-team-event section is pending work.
+Compare the actual final draft with the reviewed numbers and agreed scope.
+Check that the reader can explain why the result is favored, which player findings
+have the strongest evidence, and which plausible changes would alter them. Keep
+material conditions beside the affected rows and expose the decisive sensitivity
+in the interpretation. Verify that every headline and table uses the final model
+version and that the opening reflects the review's resolutions.
 
 Deliver all requested fixtures and the full default scope unless the user
 explicitly narrowed it. Use compact tables and substantive explanation; report
 length follows the evidence and coverage, rather than a short-answer habit or a
 word quota. The final answer stands on its own and preserves useful conclusions
-alongside the specific remaining uncertainties.
+alongside the specific remaining uncertainties. Keep the full analytical report
+in the final response by default; place raw evidence and full-precision working
+in an appendix or accessible file when useful. If the interface imposes a real
+output limit, provide the complete accessible report and preserve the decisive
+evidence, interpretation and conditions in chat, explaining the delivery limit.
 
 ## 9. Review a finished match
 
@@ -377,3 +426,4 @@ learnings file.
 
 **Complete when:** every entry in every file read is adopted, kept open or
 rejected with its reason, and the user has the list of changes made to the skill.
+
