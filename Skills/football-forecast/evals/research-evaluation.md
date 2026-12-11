@@ -11,6 +11,12 @@ them demonstrates performance on those supplied inputs; it does not establish
 that the agent can discover the scope, retrieve the data or finish a live
 research task independently.
 
+For a controlled comparison of report writing from identical evidence and
+calculations, use [Report synthesis evaluation](report-synthesis-evaluation.md).
+Its synthetic packet belongs only in that supplied-data test. Preserve the
+ordinary short prompts and autonomous source discovery in the research tests
+below. Report the two results separately.
+
 ## 1. Run the task the user actually gives
 
 Use Sol 6.2 with high reasoning in Codex when available. Start a fresh session
@@ -188,3 +194,25 @@ held-out fixture to investigate whether the repair is stable. Report the runs
 actually performed, their model/host settings, remaining defects and untested
 cases. Avoid source-count and word-count gates: completeness, reasoning,
 provenance and coherence determine the outcome.
+
+## 5. Check what survives into the delivered report
+
+Assess evidence completion and reader usefulness separately. A complete evidence
+record can support a final answer that omits its decisive findings. Inspect the
+actual delivered response alongside its source and calculation artifacts:
+
+- Does the opening reflect the analysis after review and sensitivity testing?
+- Can the reader trace the main result and leading player findings through
+  their evidence, role/exposure, matchup and forecast implication?
+- Do consequential alternatives change the stated strength or ranking when
+  warranted, with conditions beside the affected numbers?
+- Are high central probabilities distinguished from well-supported estimates?
+- Does the response retain the analysis needed to assess it, with any separate
+  report accessible through the host's supported delivery mechanism?
+
+Identify each material omission by the evidence that existed and the passage
+that needed it. Heading counts, a long attachment or a self-reported completed
+checklist do not establish reader usefulness. Honor explicit summary requests.
+Use the synthesis protocol to investigate a writing failure while holding the
+evidence fixed; retain autonomous research tests for retrieval and execution.
+

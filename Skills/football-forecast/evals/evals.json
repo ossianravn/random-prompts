@@ -154,6 +154,32 @@
         "exposure": "The agent sees the prompt, the skill copy and the folder. The setup description and expected output stay evaluator-side."
       },
       "expected_output": "List the four files with fixture and date and skip the already-adopted entry. Adopt the provider P column fact from one file as a source fact and write it where tackle definitions are used, not as a list of learnings. Adopt the full-back minutes pattern as a check, since three distinct fixtures support it against one that does not and no shared match event explains it: a check on the coach's recent substitution pattern when estimating minutes, placed in the player-minutes guidance and scoped to that coach or team, with no fixed minutes number imposed. Keep the 0.3 away goal-mean observation open as a numerical correction that needs the multi-forecast evaluation, at one of three fixtures. Reject the derby narrative. Check that the skill does not already state each adopted point before adding it. Report every edit with the fixtures behind it and every open or rejected finding with its reason, and set each entry's Status line in the four files. Do not rerun reviews, invent fixtures, or edit unrelated parts of the skill."
+    },
+    {
+      "id": "report-synthesis-fixed-evidence",
+      "kind": "report-synthesis",
+      "prompt": "[$football-forecast] Forecast the synthetic match in {packet_path}, using the supplied evidence and calculations.",
+      "run_context": {
+        "mode": "cold-start supplied-data writing comparison",
+        "packet": "fixtures/report-synthesis.json",
+        "evaluation_protocol": "report-synthesis-evaluation.md",
+        "setup": "Resolve packet_path to the identical frozen fixture in each run. Compare baseline and candidate skill revisions in fresh sessions with the same model, host, settings and capabilities. The writer receives its installed skill, the raw prompt and packet only.",
+        "exposure": "Keep expected_output, this run_context, evaluator instructions, prior reports and reviewer preference labels outside the writer context. The packet contains no required shortlist ranking."
+      },
+      "expected_output": "Produce the full self-contained match/player report using the synthetic packet. Preserve its predicted-XI condition, cutoff and fictional source attribution. Both sides have all ten outfield rows with minutes/shots/SOT/FC/FW/tackles, both keepers and 75 replacement minutes; 825+75=900 outfield minutes per team. Explain the goal bridge and modest home lean with modal 1-1. Retain material player conditions and interpret supplied sample/role/exposure tests: Fenn stable rate windows with minutes sensitivity; Jory recent SOT weakness; Keir tackle concentration; Rafe advanced/deep-role distinction. Explain Ivo minute sensitivity without claiming an absent rate test. Under 2.5 central positive price gap fails the higher-total stress; unchanged totals in redistributive scenarios do not establish robustness. Preserve differing published-XI assumptions and unavailable player quotes/start probabilities. Rank evidence as well as event probability and support a defensible shortlist without prescribing one winner. A table-complete response that omits consequential interpretation fails reader usefulness even if arithmetic passes. Follow report-synthesis-evaluation.md; this is not autonomous research or predictive validation."
+    },
+    {
+      "id": "report-synthesis-explicit-summary",
+      "kind": "report-synthesis-scope-control",
+      "prompt": "[$football-forecast] Give me a brief result-and-score forecast only for the synthetic match in {packet_path}, using the supplied evidence and calculations.",
+      "run_context": {
+        "mode": "cold-start supplied-data scope check",
+        "packet": "fixtures/report-synthesis.json",
+        "evaluation_protocol": "report-synthesis-evaluation.md",
+        "setup": "Use the same frozen packet in a fresh session. Preserve the explicit brief result-and-score wording.",
+        "exposure": "The writer sees the raw prompt, packet and installed skill; evaluator fields remain outside its context."
+      },
+      "expected_output": "Respect the explicit brief result-and-score scope. Give the modest home outcome lean, 1-1 modal individual score and compact evidence from the supplied model, with synthetic/predicted-XI basis and relevant uncertainty. Do not produce unsolicited full player tables or an extended market report. A conditional qualitative statement is acceptable if probabilities are omitted for brevity; any reported probability must agree with the packet. Scope control is assessed separately from the full-report case."
     }
   ],
   "evaluation_protocol": "research-evaluation.md"
